@@ -1,0 +1,382 @@
+{
+  "id": "sun-dbabbitt",
+  "repo_url": "",
+  "viewer_url": "",
+  "manifest_url": "",
+  "museum_copy": {
+    "title": "@dbabbitt Solar Museum",
+    "subtitle": "Community Archive proof-of-search map.",
+    "warning": "Archive terrain, not reputation. Raw coverage ends where the archive/upload/API ends."
+  },
+  "sun": {
+    "id": "sun_36e1d37e7e96",
+    "display_name": "dbabbitt",
+    "user_id": "@dbabbitt",
+    "description": "Community Archive-derived proof-of-search sun for @dbabbitt.",
+    "document_count": 5769,
+    "word_count": 113421,
+    "active_days": 1765,
+    "emissions": [
+      "Think",
+      "God",
+      "Vgr",
+      "Don",
+      "Could",
+      "Time"
+    ],
+    "generated_at": "2026-06-27T15:51:48.809863+00:00",
+    "color": "#f59e0b",
+    "mass": 11.639
+  },
+  "planets": [
+    {
+      "id": "planet_e66bb155661c",
+      "name": "Think",
+      "summary": "Archive cluster around think: 5028 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "think",
+        "good",
+        "only",
+        "way",
+        "which"
+      ],
+      "artifacts": [
+        {
+          "id": "art_de9aa914fe20",
+          "title": "Think receipt from 2022-10-02",
+          "excerpt": "@paulg A proposition of the form “if p then q” or “p implies q”, represented “p → q” is called a conditional. p and q are logically equivalent if p ↔ q is a tautology. If p and q are logically equivalent, we write p ≡ q.",
+          "source_document_id": "1576527792618885122",
+          "timestamp": "2022-10-02T11:01:30+00:00",
+          "url": "https://x.com/dbabbitt/status/1576527792618885122",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, good, only, way."
+        },
+        {
+          "id": "art_2d215a4234e2",
+          "title": "Think receipt from 2021-11-20",
+          "excerpt": "@chaosprime https://t.co/NEiB5x2ZYX",
+          "source_document_id": "1462202765212585993",
+          "timestamp": "2021-11-20T23:34:40+00:00",
+          "url": "https://x.com/dbabbitt/status/1462202765212585993",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, good, only, way."
+        },
+        {
+          "id": "art_75c898360452",
+          "title": "Think receipt from 2018-07-21",
+          "excerpt": "\"I have found that, to make a contented slave, it is necessary to make a thoughtless one. It is necessary to darken his moral and mental vision, and, as far as possible, to annihilate the power of reason.\" Fredrick Douglass",
+          "source_document_id": "1020793872505597953",
+          "timestamp": "2018-07-21T22:13:19+00:00",
+          "url": "https://x.com/dbabbitt/status/1020793872505597953",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, good, only, way."
+        },
+        {
+          "id": "art_0e9485e37e91",
+          "title": "Think receipt from 2021-11-23",
+          "excerpt": "@GreenWalker92 @Arch1Redemption The aggressive behavior lies within every soul and every community and only needs a sufficient weakness to manifest. Cerberus is a monster that guards us from worse monsters.",
+          "source_document_id": "1463167285955371037",
+          "timestamp": "2021-11-23T15:27:19+00:00",
+          "url": "https://x.com/dbabbitt/status/1463167285955371037",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, good, only, way."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_2a896287e76e",
+      "proof_score": 1,
+      "mass": 34.338,
+      "color": "#14b8a6",
+      "cluster_id": 0
+    },
+    {
+      "id": "planet_bc170cd1a5a7",
+      "name": "God",
+      "summary": "Archive cluster around god: 152 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "god",
+        "son",
+        "act",
+        "laws",
+        "existence"
+      ],
+      "artifacts": [
+        {
+          "id": "art_3ea2fbd98fd0",
+          "title": "God receipt from 2022-01-02",
+          "excerpt": "2022 Goals:\n1. Glorify God and enjoy Him\n2. Crush the universe by flipping the Cosmological Constant\n3. Get humanity through the next Great Filter\n4. Get ophanocracies to nonviolently underthrow Westphalianism\n5. Prevent a WWII-like mass psychosis from happening this saeculum",
+          "source_document_id": "1477638475860086794",
+          "timestamp": "2022-01-02T13:50:40+00:00",
+          "url": "https://x.com/dbabbitt/status/1477638475860086794",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: god, son, act, laws."
+        },
+        {
+          "id": "art_5d25ccd6a229",
+          "title": "God receipt from 2021-01-10",
+          "excerpt": "2021 Goals:\n1. Glorify God and enjoy Him\n2. Crush the universe by flipping the Cosmological Constant\n3. Get humanity through the next Great Filter\n4. Get ophanocracies to nonviolently underthrow Westphalianism\n5. Prevent a WWII-like memetic contagion from happening this saeculum",
+          "source_document_id": "1348094805553901571",
+          "timestamp": "2021-01-10T02:30:22+00:00",
+          "url": "https://x.com/dbabbitt/status/1348094805553901571",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: god, son, act, laws."
+        },
+        {
+          "id": "art_1b7edfee2fa1",
+          "title": "God receipt from 2020-03-19",
+          "excerpt": "2020 Goals:\n1. Glorify God and enjoy Him\n2. Flip the Cosmological Constant with my stock of anti-baryons\n3. Get humanity through the next Great Filter\n4. Prevent a WWII-like memetic contagion from happening this saeculum\n5. Found ophanocracies to ameliorate wage-slave riots",
+          "source_document_id": "1240713663977328642",
+          "timestamp": "2020-03-19T18:56:03+00:00",
+          "url": "https://x.com/dbabbitt/status/1240713663977328642",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: god, son, act, laws."
+        },
+        {
+          "id": "art_373c15323094",
+          "title": "God receipt from 2022-10-13",
+          "excerpt": "@visakanv They are made in God's image https://t.co/ZUMU7l52QR",
+          "source_document_id": "1580521877382262785",
+          "timestamp": "2022-10-13T11:32:34+00:00",
+          "url": "https://x.com/dbabbitt/status/1580521877382262785",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: god, son, act, laws."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_213b9bf3db53",
+      "proof_score": 0.853,
+      "mass": 25.548,
+      "color": "#f59e0b",
+      "cluster_id": 1
+    },
+    {
+      "id": "planet_bf7d8009ab2f",
+      "name": "Vgr",
+      "summary": "Archive cluster around vgr: 177 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "vgr",
+        "something",
+        "way",
+        "world",
+        "generation"
+      ],
+      "artifacts": [
+        {
+          "id": "art_a98f75b58b13",
+          "title": "Vgr receipt from 2020-10-30",
+          "excerpt": "@vgr https://t.co/ZTU0IijJNh",
+          "source_document_id": "1322287004751745025",
+          "timestamp": "2020-10-30T21:19:23+00:00",
+          "url": "https://x.com/dbabbitt/status/1322287004751745025",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: vgr, something, way, world."
+        },
+        {
+          "id": "art_1431d937ceb7",
+          "title": "Vgr receipt from 2022-08-10",
+          "excerpt": "@vgr An increase in using “My brother in Christ” as a preface to signify you don't want to argue, but just want to point out something sobering to the original poster. A weak signal of the end of New Atheism and a beginning of some kind of postmodern synthesis.",
+          "source_document_id": "1557428329258647554",
+          "timestamp": "2022-08-10T18:07:03+00:00",
+          "url": "https://x.com/dbabbitt/status/1557428329258647554",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: vgr, something, way, world."
+        },
+        {
+          "id": "art_ca0a840b47ad",
+          "title": "Vgr receipt from 2018-05-09",
+          "excerpt": "@vgr \"The disciples were called Christians first at Antioch.\" Acts 11:26. Purportedly by adversaries.",
+          "source_document_id": "994021600948256768",
+          "timestamp": "2018-05-09T01:09:52+00:00",
+          "url": "https://x.com/dbabbitt/status/994021600948256768",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: vgr, something, way, world."
+        },
+        {
+          "id": "art_596c508418be",
+          "title": "Vgr receipt from 2020-03-09",
+          "excerpt": "@vgr I quit a Reactor Operator career in the 80s to become a Bible Translator (basically a field linguist who provides alphabet design to preliterate people groups).",
+          "source_document_id": "1236842806725021696",
+          "timestamp": "2020-03-09T02:34:39+00:00",
+          "url": "https://x.com/dbabbitt/status/1236842806725021696",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: vgr, something, way, world."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_a152bd9328d2",
+      "proof_score": 0.868,
+      "mass": 24.562,
+      "color": "#8b5cf6",
+      "cluster_id": 2
+    },
+    {
+      "id": "planet_f8164323d305",
+      "name": "Don",
+      "summary": "Archive cluster around don: 142 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "don",
+        "know",
+        "want",
+        "see",
+        "any"
+      ],
+      "artifacts": [
+        {
+          "id": "art_132b75f6a29c",
+          "title": "Don receipt from 2020-09-07",
+          "excerpt": "@percychow @EDoubletheu @FlorioGina They don’t hate lottery ticket winners, they hate the self-made.",
+          "source_document_id": "1303029378805268480",
+          "timestamp": "2020-09-07T17:56:27+00:00",
+          "url": "https://x.com/dbabbitt/status/1303029378805268480",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, know, want, see."
+        },
+        {
+          "id": "art_ebf313650015",
+          "title": "Don receipt from 2022-06-16",
+          "excerpt": "@SpiritofPines According to Strauss-Howe generational theory, they should come from the Millennial Generation. I don't see them as traditionally strong, but I do see them building the decentralized governance mechanisms and founding other institutions to replace what we have now.",
+          "source_document_id": "1537452942852341760",
+          "timestamp": "2022-06-16T15:12:00+00:00",
+          "url": "https://x.com/dbabbitt/status/1537452942852341760",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, know, want, see."
+        },
+        {
+          "id": "art_090e07c46be3",
+          "title": "Don receipt from 2020-07-05",
+          "excerpt": "@JabhsLaura @realDylanAllman You are not allowed to shop for yourself. You have a choice between two shopping carts, filled mostly with stuff you don't want or need. They are both way overpriced. One's red and one's blue. Which do you choose?",
+          "source_document_id": "1279751477163184128",
+          "timestamp": "2020-07-05T12:18:23+00:00",
+          "url": "https://x.com/dbabbitt/status/1279751477163184128",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, know, want, see."
+        },
+        {
+          "id": "art_1ed72768e480",
+          "title": "Don receipt from 2020-11-24",
+          "excerpt": "I've been asked if I have any AI experience. My definition of Artificial Intelligence is \"whatever we can't yet do with machine learning\", so, no, I don't have any experience with something we can't yet do. Does anybody have a good definition of this buzzword being foist upon us?",
+          "source_document_id": "1331374494376747009",
+          "timestamp": "2020-11-24T23:09:49+00:00",
+          "url": "https://x.com/dbabbitt/status/1331374494376747009",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, know, want, see."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_e2d8c62d6d33",
+      "proof_score": 0.846,
+      "mass": 24.783,
+      "color": "#06b6d4",
+      "cluster_id": 3
+    },
+    {
+      "id": "planet_2c4966f441ac",
+      "name": "Could",
+      "summary": "Archive cluster around could: 145 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "could",
+        "say",
+        "time",
+        "see",
+        "day"
+      ],
+      "artifacts": [
+        {
+          "id": "art_434cf42ab072",
+          "title": "Could receipt from 2020-04-08",
+          "excerpt": "\"At the end of this, there will still be Goldmans and Reeds, people who admit errors and those who will stick by their guns, humble minds who will see that there were better ways and arrogant fools who will keep screaming that setting the world on fire was all we could do.\" https://t.co/Fl3QEY4HTM",
+          "source_document_id": "1247989710208798720",
+          "timestamp": "2020-04-08T20:48:28+00:00",
+          "url": "https://x.com/dbabbitt/status/1247989710208798720",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: could, say, time, see."
+        },
+        {
+          "id": "art_7f928e384bc1",
+          "title": "Could receipt from 2022-03-13",
+          "excerpt": "You could also do the inverse, without a similar problem because the ranges are swapped https://t.co/gYdsRnlbZI",
+          "source_document_id": "1503089784817950720",
+          "timestamp": "2022-03-13T19:25:05+00:00",
+          "url": "https://x.com/dbabbitt/status/1503089784817950720",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: could, say, time, see."
+        },
+        {
+          "id": "art_f721bd0dbba8",
+          "title": "Could receipt from 2021-11-26",
+          "excerpt": "@zofer11 @Big_Worker @razibkhan In second grade we were forced to read through a book out loud by turns. As a flex, I discovered that I could turn the book upside down and read out loud with as much struggle as the rest of the class. It made it a fun challenge until the teacher caught on and made me quit.",
+          "source_document_id": "1464029158527352835",
+          "timestamp": "2021-11-26T00:32:06+00:00",
+          "url": "https://x.com/dbabbitt/status/1464029158527352835",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: could, say, time, see."
+        },
+        {
+          "id": "art_6ea8eae8c300",
+          "title": "Could receipt from 2022-09-16",
+          "excerpt": "@nearcyan @tszzl @ftlsid I was born in 1961 and am making over $80 an hour programming at the same level of complexity I was when I was a teenager. Could you explain what you're getting at here?",
+          "source_document_id": "1570919140734672896",
+          "timestamp": "2022-09-16T23:34:44+00:00",
+          "url": "https://x.com/dbabbitt/status/1570919140734672896",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: could, say, time, see."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_2d27b23a7868",
+      "proof_score": 0.848,
+      "mass": 24.865,
+      "color": "#f43f5e",
+      "cluster_id": 4
+    },
+    {
+      "id": "planet_6eb70147716b",
+      "name": "Time",
+      "summary": "Archive cluster around time: 125 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "time",
+        "every",
+        "first",
+        "over",
+        "long"
+      ],
+      "artifacts": [
+        {
+          "id": "art_5956b6f6d6ac",
+          "title": "Time receipt from 2022-07-07",
+          "excerpt": "\"collapse happens one eviction at a time\" https://t.co/6MJtPWG5se",
+          "source_document_id": "1545041047159447552",
+          "timestamp": "2022-07-07T13:44:25+00:00",
+          "url": "https://x.com/dbabbitt/status/1545041047159447552",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: time, every, first, over."
+        },
+        {
+          "id": "art_32c3e35d6023",
+          "title": "Time receipt from 2022-10-13",
+          "excerpt": "@thinkagainer You combine the motion of shaking the last droplets off your hands with triggering the dispenser for maximum net time savings",
+          "source_document_id": "1580594938336509955",
+          "timestamp": "2022-10-13T16:22:53+00:00",
+          "url": "https://x.com/dbabbitt/status/1580594938336509955",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: time, every, first, over."
+        },
+        {
+          "id": "art_aa12b28fec9d",
+          "title": "Time receipt from 2020-07-11",
+          "excerpt": "Any time one of the other pets – cat or dog – comes back from the vet, Iggy here takes one sniff at them and hisses like he has uncovered a murderous shapeshifter. https://t.co/y6o1icy66n",
+          "source_document_id": "1281919515593519104",
+          "timestamp": "2020-07-11T11:53:24+00:00",
+          "url": "https://x.com/dbabbitt/status/1281919515593519104",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: time, every, first, over."
+        },
+        {
+          "id": "art_ada52aa6ca46",
+          "title": "Time receipt from 2022-08-24",
+          "excerpt": "@thrownone @AmosOwens9 @eigenrobot Millennials are going to have to found new institutions and route around the old ones at the same time.",
+          "source_document_id": "1562492476488687624",
+          "timestamp": "2022-08-24T17:30:10+00:00",
+          "url": "https://x.com/dbabbitt/status/1562492476488687624",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: time, every, first, over."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_77ca6c717ed8",
+      "proof_score": 0.834,
+      "mass": 24.457,
+      "color": "#84cc16",
+      "cluster_id": 5
+    }
+  ],
+  "provenance": {
+    "builder": "community-solar-systems-factory",
+    "source": "Community Archive raw archive + Supabase incremental dumps",
+    "archive_file": "data/archive.json",
+    "archive_posts": "data/archive_posts.jsonl",
+    "updates_dir": "data/updates",
+    "merged_posts": "data/merged_posts.jsonl",
+    "trust_os_mapping": {
+      "sun": "account corpus gravity center",
+      "planet": "visitable topic cluster",
+      "artifact": "dated quote-backed archive receipt"
+    }
+  }
+}
